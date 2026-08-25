@@ -1,0 +1,14 @@
+# Claude Code session/config directory - local tooling state, not part of the published repo
+.claude/
+
+# Internal working plan used to audit the services and build this repo's docs - not meant for public consumption
+implementation-plan.md
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
